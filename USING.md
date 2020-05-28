@@ -47,4 +47,3 @@ The syntax could use a bit of improvement; this helps:
    [OBJECTS POINT NAMES PT OBJECTS]    \ kinda like local variables
    PT Y !  PT X ! ;
 ```
-without having to    
